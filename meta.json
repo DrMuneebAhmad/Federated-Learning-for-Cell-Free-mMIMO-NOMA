@@ -1,0 +1,361 @@
+{
+ "config": {
+  "n_ap": 16,
+  "n_ant": 4,
+  "k_local": 6,
+  "l_max": 3,
+  "tau_p": 20,
+  "ul_offset_db": -10.0,
+  "eps_sic": 0.05,
+  "gamma_min_db": 3.0,
+  "alpha_grid": [
+   0.0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "fixed_split": [
+   0.6,
+   0.3,
+   0.1
+  ],
+  "episode_len": 25,
+  "snr_train_db": [
+   0.0,
+   30.0
+  ],
+  "snr_test_db": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "snr_main_db": 20.0,
+  "n_source_blocks": 20000,
+  "n_train_min": 300,
+  "n_train_max": 1000,
+  "n_test_blocks": 200,
+  "d_hidden": 128,
+  "d_embed": 64,
+  "pre_epochs": 25,
+  "pre_lr": 0.001,
+  "fl_lr": 0.001,
+  "local_steps": 10,
+  "rounds": 30,
+  "rounds_cold": 60,
+  "eval_every": 3,
+  "batch": 200,
+  "loss_weights": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tau_pair": 0.5,
+  "mu_prox": 0.01,
+  "uncertainty_floor": 1e-06,
+  "chi_theta": 0.1,
+  "chi_phi": 0.1,
+  "bits_q": 8,
+  "header_bits": 256,
+  "fronthaul_bps": 1000000.0,
+  "fronthaul_latency_s": 0.002,
+  "error_feedback": true,
+  "seed": 2026
+ },
+ "aps": [
+  {
+   "ap": 0,
+   "n_train_blocks": 940,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    1.9961877076026822,
+    -2.21626925157317
+   ],
+   "angle_spread": 0.2105975293371537
+  },
+  {
+   "ap": 1,
+   "n_train_blocks": 886,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    -0.6876447598342992,
+    -2.4108314046497936
+   ],
+   "angle_spread": 0.14843072600153656
+  },
+  {
+   "ap": 2,
+   "n_train_blocks": 971,
+   "corr": 0.9,
+   "shadow_db": 10,
+   "d_min": 15,
+   "d_max": 200,
+   "ar": 0.95,
+   "mismatch_db": 4,
+   "contam_prob": 0.9,
+   "contam_db": 5,
+   "kind": 0,
+   "angles": [
+    2.4140530003697807,
+    1.0852737594160269
+   ],
+   "angle_spread": 0.18143546667478583
+  },
+  {
+   "ap": 3,
+   "n_train_blocks": 888,
+   "corr": 0.95,
+   "shadow_db": 5,
+   "d_min": 40,
+   "d_max": 450,
+   "ar": 0.99,
+   "mismatch_db": 1,
+   "contam_prob": 0.4,
+   "contam_db": 12,
+   "kind": 2,
+   "angles": [
+    2.2994339490020126,
+    0.07039048946681703
+   ],
+   "angle_spread": 0.12024834643878347
+  },
+  {
+   "ap": 4,
+   "n_train_blocks": 405,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    1.5595021725264573,
+    -2.999655466409522
+   ],
+   "angle_spread": 0.20744542555251522
+  },
+  {
+   "ap": 5,
+   "n_train_blocks": 642,
+   "corr": 0.95,
+   "shadow_db": 5,
+   "d_min": 40,
+   "d_max": 450,
+   "ar": 0.99,
+   "mismatch_db": 1,
+   "contam_prob": 0.4,
+   "contam_db": 12,
+   "kind": 2,
+   "angles": [
+    -0.12383120326357178,
+    -2.8962462670069673
+   ],
+   "angle_spread": 0.2001405484226358
+  },
+  {
+   "ap": 6,
+   "n_train_blocks": 778,
+   "corr": 0.9,
+   "shadow_db": 10,
+   "d_min": 15,
+   "d_max": 200,
+   "ar": 0.95,
+   "mismatch_db": 4,
+   "contam_prob": 0.9,
+   "contam_db": 5,
+   "kind": 0,
+   "angles": [
+    0.9176108020025655,
+    -1.6290512094669924
+   ],
+   "angle_spread": 0.2095513317278443
+  },
+  {
+   "ap": 7,
+   "n_train_blocks": 417,
+   "corr": 0.9,
+   "shadow_db": 10,
+   "d_min": 15,
+   "d_max": 200,
+   "ar": 0.95,
+   "mismatch_db": 4,
+   "contam_prob": 0.9,
+   "contam_db": 5,
+   "kind": 0,
+   "angles": [
+    3.1000270512583956,
+    0.3194532910348684
+   ],
+   "angle_spread": 0.17410658098234777
+  },
+  {
+   "ap": 8,
+   "n_train_blocks": 874,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    -1.471127772609394,
+    0.05170821445119955
+   ],
+   "angle_spread": 0.12306399722430633
+  },
+  {
+   "ap": 9,
+   "n_train_blocks": 786,
+   "corr": 0.9,
+   "shadow_db": 10,
+   "d_min": 15,
+   "d_max": 200,
+   "ar": 0.95,
+   "mismatch_db": 4,
+   "contam_prob": 0.9,
+   "contam_db": 5,
+   "kind": 0,
+   "angles": [
+    -0.08885299757946541,
+    -3.1069297635184574
+   ],
+   "angle_spread": 0.23115565775776428
+  },
+  {
+   "ap": 10,
+   "n_train_blocks": 698,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    3.0410512403138696,
+    -2.7890545155652293
+   ],
+   "angle_spread": 0.21356706895072425
+  },
+  {
+   "ap": 11,
+   "n_train_blocks": 554,
+   "corr": 0.5,
+   "shadow_db": 8,
+   "d_min": 30,
+   "d_max": 350,
+   "ar": 0.97,
+   "mismatch_db": 2,
+   "contam_prob": 0.6,
+   "contam_db": 10,
+   "kind": 1,
+   "angles": [
+    -0.8643063048024988,
+    -2.458187576556127
+   ],
+   "angle_spread": 0.14880013480085869
+  },
+  {
+   "ap": 12,
+   "n_train_blocks": 578,
+   "corr": 0.9,
+   "shadow_db": 10,
+   "d_min": 15,
+   "d_max": 200,
+   "ar": 0.95,
+   "mismatch_db": 4,
+   "contam_prob": 0.9,
+   "contam_db": 5,
+   "kind": 0,
+   "angles": [
+    2.4539172480286835,
+    -0.7768520942842634
+   ],
+   "angle_spread": 0.24965655597180622
+  },
+  {
+   "ap": 13,
+   "n_train_blocks": 566,
+   "corr": 0.95,
+   "shadow_db": 5,
+   "d_min": 40,
+   "d_max": 450,
+   "ar": 0.99,
+   "mismatch_db": 1,
+   "contam_prob": 0.4,
+   "contam_db": 12,
+   "kind": 2,
+   "angles": [
+    -2.8832567791220116,
+    0.9379421157732164
+   ],
+   "angle_spread": 0.10167647269085672
+  },
+  {
+   "ap": 14,
+   "n_train_blocks": 561,
+   "corr": 0.5,
+   "shadow_db": 8,
+   "d_min": 30,
+   "d_max": 350,
+   "ar": 0.97,
+   "mismatch_db": 2,
+   "contam_prob": 0.6,
+   "contam_db": 10,
+   "kind": 1,
+   "angles": [
+    1.415625210648063,
+    2.5951884059619044
+   ],
+   "angle_spread": 0.16092826482840922
+  },
+  {
+   "ap": 15,
+   "n_train_blocks": 595,
+   "corr": 0.2,
+   "shadow_db": 8,
+   "d_min": 20,
+   "d_max": 300,
+   "ar": 0.7,
+   "mismatch_db": 5,
+   "contam_prob": 0.7,
+   "contam_db": 6,
+   "kind": 3,
+   "angles": [
+    0.5709912409127509,
+    -0.951517309798604
+   ],
+   "angle_spread": 0.217633752693617
+  }
+ ]
+}
