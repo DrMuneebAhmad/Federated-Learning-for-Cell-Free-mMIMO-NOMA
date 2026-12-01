@@ -1,0 +1,69 @@
+{
+  "n_ap": 16,
+  "n_ant": 4,
+  "k_local": 6,
+  "l_max": 3,
+  "tau_p": 20,
+  "ul_offset_db": -10.0,
+  "eps_sic": 0.05,
+  "gamma_min_db": 3.0,
+  "alpha_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "fixed_split": [
+    0.6,
+    0.3,
+    0.1
+  ],
+  "episode_len": 25,
+  "snr_train_db": [
+    0.0,
+    30.0
+  ],
+  "snr_test_db": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "snr_main_db": 20.0,
+  "n_source_blocks": 20000,
+  "n_train_min": 300,
+  "n_train_max": 1000,
+  "n_test_blocks": 200,
+  "d_hidden": 128,
+  "d_embed": 64,
+  "pre_epochs": 25,
+  "pre_lr": 0.001,
+  "fl_lr": 0.001,
+  "local_steps": 10,
+  "rounds": 30,
+  "rounds_cold": 60,
+  "eval_every": 3,
+  "batch": 200,
+  "loss_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "tau_pair": 0.5,
+  "mu_prox": 0.01,
+  "uncertainty_floor": 1e-06,
+  "chi_theta": 0.1,
+  "chi_phi": 0.1,
+  "bits_q": 8,
+  "header_bits": 256,
+  "fronthaul_bps": 1000000.0,
+  "fronthaul_latency_s": 0.002,
+  "error_feedback": true,
+  "seed": 2026
+}

@@ -1,0 +1,117 @@
+      data ready (0 s)
+[2/6] Conventional references on the test sets
+[3/6] Offline transfer pretraining on the source CSV (oracle labels)
+    pretrain epoch  1/25: loss 1.2306
+    pretrain epoch  2/25: loss 0.6525
+    pretrain epoch  3/25: loss 0.5975
+    pretrain epoch  4/25: loss 0.5759
+    pretrain epoch  5/25: loss 0.5591
+    pretrain epoch  6/25: loss 0.5441
+    pretrain epoch  7/25: loss 0.5365
+    pretrain epoch  8/25: loss 0.5254
+    pretrain epoch  9/25: loss 0.5218
+    pretrain epoch 10/25: loss 0.5138
+    pretrain epoch 11/25: loss 0.5085
+    pretrain epoch 12/25: loss 0.5020
+    pretrain epoch 13/25: loss 0.4970
+    pretrain epoch 14/25: loss 0.4936
+    pretrain epoch 15/25: loss 0.4912
+    pretrain epoch 16/25: loss 0.4856
+    pretrain epoch 17/25: loss 0.4829
+    pretrain epoch 18/25: loss 0.4805
+    pretrain epoch 19/25: loss 0.4777
+    pretrain epoch 20/25: loss 0.4739
+    pretrain epoch 21/25: loss 0.4723
+    pretrain epoch 22/25: loss 0.4725
+    pretrain epoch 23/25: loss 0.4669
+    pretrain epoch 24/25: loss 0.4650
+    pretrain epoch 25/25: loss 0.4625
+[4/6] Federated training at the APs, starting from the transfer-pretrained model
+    [vr      ] round  3: nmse=0.0599 pair_acc=0.9060 icr=0.0184 sfr=0.0306 sum_se=6.6474
+    [vr      ] round  6: nmse=0.0571 pair_acc=0.9060 icr=0.0163 sfr=0.0312 sum_se=6.6392
+    [vr      ] round  9: nmse=0.0568 pair_acc=0.9053 icr=0.0214 sfr=0.0306 sum_se=6.6545
+    [vr      ] round 12: nmse=0.0583 pair_acc=0.9043 icr=0.0260 sfr=0.0306 sum_se=6.6783
+    [vr      ] round 15: nmse=0.0588 pair_acc=0.9043 icr=0.0283 sfr=0.0325 sum_se=6.6913
+    [vr      ] round 18: nmse=0.0576 pair_acc=0.9064 icr=0.0248 sfr=0.0331 sum_se=6.6777
+    [vr      ] round 21: nmse=0.0596 pair_acc=0.9069 icr=0.0210 sfr=0.0344 sum_se=6.6631
+    [vr      ] round 24: nmse=0.0589 pair_acc=0.9064 icr=0.0207 sfr=0.0344 sum_se=6.6775
+    [vr      ] round 27: nmse=0.0582 pair_acc=0.9046 icr=0.0229 sfr=0.0306 sum_se=6.6947
+    [vr      ] round 30: nmse=0.0581 pair_acc=0.9042 icr=0.0260 sfr=0.0366 sum_se=6.6982
+    [local   ] round  3: nmse=0.0589 pair_acc=0.9027 icr=0.0205 sfr=0.0344 sum_se=6.6830
+    [local   ] round  6: nmse=0.0586 pair_acc=0.9009 icr=0.0234 sfr=0.0334 sum_se=6.6868
+    [local   ] round  9: nmse=0.0586 pair_acc=0.9008 icr=0.0250 sfr=0.0297 sum_se=6.6893
+    [local   ] round 12: nmse=0.0587 pair_acc=0.9001 icr=0.0257 sfr=0.0284 sum_se=6.6866
+    [local   ] round 15: nmse=0.0587 pair_acc=0.8981 icr=0.0313 sfr=0.0288 sum_se=6.6767
+    [local   ] round 18: nmse=0.0587 pair_acc=0.8968 icr=0.0310 sfr=0.0319 sum_se=6.6878
+    [local   ] round 21: nmse=0.0587 pair_acc=0.8971 icr=0.0303 sfr=0.0256 sum_se=6.6752
+    [local   ] round 24: nmse=0.0587 pair_acc=0.8950 icr=0.0367 sfr=0.0300 sum_se=6.6813
+    [local   ] round 27: nmse=0.0586 pair_acc=0.8953 icr=0.0354 sfr=0.0278 sum_se=6.6826
+    [local   ] round 30: nmse=0.0586 pair_acc=0.8934 icr=0.0365 sfr=0.0312 sum_se=6.6832
+    [central ] round  3: nmse=0.0576 pair_acc=0.9053 icr=0.0222 sfr=0.0334 sum_se=6.6780
+    [central ] round  6: nmse=0.0579 pair_acc=0.9062 icr=0.0221 sfr=0.0309 sum_se=6.6768
+    [central ] round  9: nmse=0.0583 pair_acc=0.9055 icr=0.0233 sfr=0.0312 sum_se=6.6835
+    [central ] round 12: nmse=0.0587 pair_acc=0.9061 icr=0.0214 sfr=0.0391 sum_se=6.6908
+    [central ] round 15: nmse=0.0578 pair_acc=0.9063 icr=0.0263 sfr=0.0425 sum_se=6.6916
+    [central ] round 18: nmse=0.0584 pair_acc=0.9047 icr=0.0256 sfr=0.0369 sum_se=6.6985
+    [central ] round 21: nmse=0.0582 pair_acc=0.9055 icr=0.0247 sfr=0.0372 sum_se=6.6967
+    [central ] round 24: nmse=0.0582 pair_acc=0.9058 icr=0.0248 sfr=0.0359 sum_se=6.6852
+    [central ] round 27: nmse=0.0583 pair_acc=0.9056 icr=0.0254 sfr=0.0425 sum_se=6.7042
+    [central ] round 30: nmse=0.0585 pair_acc=0.9040 icr=0.0305 sfr=0.0406 sum_se=6.6978
+    [vr      ] round  3: nmse=0.0599 pair_acc=0.9066 icr=0.0173 sfr=0.0309 sum_se=6.6468
+    [vr      ] round  6: nmse=0.0574 pair_acc=0.9064 icr=0.0218 sfr=0.0353 sum_se=6.6560
+    [vr      ] round  9: nmse=0.0571 pair_acc=0.9052 icr=0.0212 sfr=0.0341 sum_se=6.6646
+    [vr      ] round 12: nmse=0.0592 pair_acc=0.9058 icr=0.0223 sfr=0.0334 sum_se=6.6704
+    [vr      ] round 15: nmse=0.0592 pair_acc=0.9061 icr=0.0274 sfr=0.0309 sum_se=6.6713
+    [vr      ] round 18: nmse=0.0577 pair_acc=0.9056 icr=0.0242 sfr=0.0331 sum_se=6.6656
+    [vr      ] round 21: nmse=0.0591 pair_acc=0.9063 icr=0.0228 sfr=0.0356 sum_se=6.6743
+    [vr      ] round 24: nmse=0.0583 pair_acc=0.9061 icr=0.0269 sfr=0.0353 sum_se=6.6819
+    [vr      ] round 27: nmse=0.0591 pair_acc=0.9059 icr=0.0221 sfr=0.0369 sum_se=6.6839
+    [vr      ] round 30: nmse=0.0575 pair_acc=0.9058 icr=0.0284 sfr=0.0391 sum_se=6.6885
+[5/6] Federated training from scratch (no transfer)
+    [vr      ] round  4: nmse=0.0597 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4641
+    [vr      ] round  8: nmse=0.0585 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4641
+    [vr      ] round 12: nmse=0.0569 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4634
+    [vr      ] round 16: nmse=0.0568 pair_acc=0.9037 icr=0.0101 sfr=0.0019 sum_se=6.5019
+    [vr      ] round 20: nmse=0.0585 pair_acc=0.9032 icr=0.0288 sfr=0.0056 sum_se=6.5324
+    [vr      ] round 24: nmse=0.0589 pair_acc=0.9037 icr=0.0332 sfr=0.0050 sum_se=6.5284
+    [vr      ] round 28: nmse=0.0576 pair_acc=0.9047 icr=0.0355 sfr=0.0066 sum_se=6.5353
+    [vr      ] round 32: nmse=0.0577 pair_acc=0.9055 icr=0.0373 sfr=0.0066 sum_se=6.5512
+    [vr      ] round 36: nmse=0.0583 pair_acc=0.9057 icr=0.0404 sfr=0.0088 sum_se=6.5557
+    [vr      ] round 40: nmse=0.0577 pair_acc=0.9053 icr=0.0331 sfr=0.0106 sum_se=6.5561
+    [vr      ] round 44: nmse=0.0587 pair_acc=0.9048 icr=0.0209 sfr=0.0081 sum_se=6.5520
+    [vr      ] round 48: nmse=0.0593 pair_acc=0.9066 icr=0.0328 sfr=0.0141 sum_se=6.5775
+    [vr      ] round 52: nmse=0.0584 pair_acc=0.9069 icr=0.0250 sfr=0.0109 sum_se=6.5741
+    [vr      ] round 56: nmse=0.0586 pair_acc=0.9056 icr=0.0144 sfr=0.0100 sum_se=6.5595
+    [vr      ] round 60: nmse=0.0585 pair_acc=0.9066 icr=0.0205 sfr=0.0138 sum_se=6.5987
+    [local   ] round  4: nmse=0.0594 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4673
+    [local   ] round  8: nmse=0.0590 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4651
+    [local   ] round 12: nmse=0.0587 pair_acc=0.9020 icr=0.0021 sfr=0.0013 sum_se=6.4763
+    [local   ] round 16: nmse=0.0586 pair_acc=0.9018 icr=0.0064 sfr=0.0038 sum_se=6.5096
+    [local   ] round 20: nmse=0.0584 pair_acc=0.9029 icr=0.0075 sfr=0.0041 sum_se=6.5195
+    [local   ] round 24: nmse=0.0585 pair_acc=0.9025 icr=0.0088 sfr=0.0041 sum_se=6.5347
+    [local   ] round 28: nmse=0.0585 pair_acc=0.9025 icr=0.0102 sfr=0.0044 sum_se=6.5377
+    [local   ] round 32: nmse=0.0586 pair_acc=0.9026 icr=0.0112 sfr=0.0063 sum_se=6.5560
+    [local   ] round 36: nmse=0.0584 pair_acc=0.9020 icr=0.0106 sfr=0.0059 sum_se=6.5529
+    [local   ] round 40: nmse=0.0583 pair_acc=0.9011 icr=0.0135 sfr=0.0069 sum_se=6.5595
+    [local   ] round 44: nmse=0.0583 pair_acc=0.9020 icr=0.0142 sfr=0.0088 sum_se=6.5611
+    [local   ] round 48: nmse=0.0582 pair_acc=0.9009 icr=0.0134 sfr=0.0075 sum_se=6.5609
+    [local   ] round 52: nmse=0.0584 pair_acc=0.9008 icr=0.0161 sfr=0.0094 sum_se=6.5676
+    [local   ] round 56: nmse=0.0583 pair_acc=0.8993 icr=0.0193 sfr=0.0103 sum_se=6.5736
+    [local   ] round 60: nmse=0.0581 pair_acc=0.8997 icr=0.0198 sfr=0.0091 sum_se=6.5762
+    [central ] round  4: nmse=0.0575 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4643
+    [central ] round  8: nmse=0.0584 pair_acc=0.9007 icr=0.0000 sfr=0.0000 sum_se=6.4641
+    [central ] round 12: nmse=0.0577 pair_acc=0.9020 icr=0.0032 sfr=0.0006 sum_se=6.4709
+    [central ] round 16: nmse=0.0590 pair_acc=0.9027 icr=0.0070 sfr=0.0019 sum_se=6.4815
+    [central ] round 20: nmse=0.0583 pair_acc=0.9038 icr=0.0091 sfr=0.0034 sum_se=6.5124
+    [central ] round 24: nmse=0.0588 pair_acc=0.9047 icr=0.0115 sfr=0.0059 sum_se=6.5214
+    [central ] round 28: nmse=0.0581 pair_acc=0.9050 icr=0.0124 sfr=0.0063 sum_se=6.5379
+    [central ] round 32: nmse=0.0582 pair_acc=0.9062 icr=0.0141 sfr=0.0069 sum_se=6.5561
+    [central ] round 36: nmse=0.0588 pair_acc=0.9054 icr=0.0108 sfr=0.0103 sum_se=6.5532
+    [central ] round 40: nmse=0.0582 pair_acc=0.9061 icr=0.0112 sfr=0.0116 sum_se=6.5606
+    [central ] round 44: nmse=0.0582 pair_acc=0.9065 icr=0.0119 sfr=0.0141 sum_se=6.5771
+    [central ] round 48: nmse=0.0583 pair_acc=0.9047 icr=0.0077 sfr=0.0084 sum_se=6.5457
+    [central ] round 52: nmse=0.0581 pair_acc=0.9057 icr=0.0099 sfr=0.0116 sum_se=6.5694
+    [central ] round 56: nmse=0.0581 pair_acc=0.9053 icr=0.0074 sfr=0.0103 sum_se=6.5574
+    [central ] round 60: nmse=0.0579 pair_acc=0.9064 icr=0.0104 sfr=0.0159 sum_se=6.5989
+[6/6] Final learned scheme vs SNR, figures
+Done in 1005.5 s -> /home/claude/p6/repo/results

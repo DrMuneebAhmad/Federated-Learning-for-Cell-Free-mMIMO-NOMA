@@ -1,0 +1,7 @@
+{
+ "source_target_mismatch_eq30": 0.39899429467719516,
+ "runtime_s": 1005.5,
+ "main_snr_db": 20.0,
+ "n_parameters_shared_backbone": 66851,
+ "n_parameters_4_separate_models": 267404
+}
